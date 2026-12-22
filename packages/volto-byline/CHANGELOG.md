@@ -10,6 +10,7 @@
 
 ## [Unreleased]
 
+- Bump Volto from 19.7.0 to 19.9.0 [fosten]
 - Bump pnpm from 10.20.0 to 12.30.1 [fosten]
 - Bump Volto from 19.1.5 to 19.7.0 [fosten]
 - Replace @plone/babel-preset-razzle/webpack-plugins with @plone/volto/webpack-plugins [fosten]
